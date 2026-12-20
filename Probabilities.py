@@ -1,5 +1,6 @@
 
 from Combinatorics import *
+import numpy as np
 
 
 def Binom_exact(N,p,s):
@@ -24,4 +25,48 @@ def Binom_exact(N,p,s):
     return Choose(N,s) * p**(s) * (1-p)**(f)
 
 
-print(Binom_exact(6,0.5,2))
+
+
+
+def Binom_upper(N,p,s):
+
+    """
+    Computes the probability of having at most s-many successes at probability s
+    """
+
+    probs = list(Binom_exact(N,p,k) for k in range(s))
+    return sum(probs)
+    
+
+
+
+
+def Binom_lower(N,p,s):
+
+    """
+    Computes the probability of having at least s-many successes at probability s
+    """
+
+    return 1-Binom_upper(N,p,s)
+
+
+
+
+def Binom_mean(N,p,s):
+
+    """
+    Computes the mean.
+    """
+
+    return N*p 
+
+
+
+
+def Binom_dev(N,p,s):
+
+    """
+    Computes the standard deviation
+    """
+
+    return np.sqrt(N*p*(1-p))
