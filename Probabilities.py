@@ -27,7 +27,6 @@ def Binom_exact(N,p,s):
 
 
 
-
 def Binom_upper(N,p,s):
 
     """
@@ -37,7 +36,6 @@ def Binom_upper(N,p,s):
     probs = list(Binom_exact(N,p,k) for k in range(s))
     return sum(probs)
     
-
 
 
 
