@@ -22,14 +22,14 @@ target_failureBonus = (1 - target_probabilityBonus)
 
 #Binomial calculuations for advantages and disadvantages
 #The %.2f" % is a classical rounding to two decimals code in Python lingo
-chance_plain = "%.2f" % Binom_exact(1,target_probability,1)
-chance_bonus = "%.2f" % Binom_exact(1,target_probabilityBonus,1)
-chance_adv = "%.2f" % Binom_lower(2,target_probability,1)
-chance_adv_bonus = "%.2f" % Binom_lower(2,target_probabilityBonus,1)
-chance_disadv = "%.2f" % (1 - Binom_lower(2,target_failure,1))
-chance_disadv_bonus = "%.2f" % (1 - Binom_lower(2,target_failureBonus,1))
+chance_plain = Binom_exact(1,target_probability,1)
+chance_bonus = Binom_exact(1,target_probabilityBonus,1)
+chance_adv = Binom_lower(2,target_probability,1)
+chance_adv_bonus = Binom_lower(2,target_probabilityBonus,1)
+chance_disadv = (1 - Binom_lower(2,target_failure,1))
+chance_disadv_bonus = (1 - Binom_lower(2,target_failureBonus,1))
 
-non_bonus = []
+
 
 #Lists
 Distribution = {
