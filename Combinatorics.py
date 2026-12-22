@@ -1,6 +1,4 @@
 
-
-
 def Fac(N):
 
     "Computes factorial of a nonnegative integer with a memo for speed"
@@ -13,7 +11,6 @@ def Fac(N):
     Product = Fac(N-1)*N
     computed[N] = Product
     return Product
-
 
 
 
