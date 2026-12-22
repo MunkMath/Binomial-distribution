@@ -55,7 +55,7 @@ frame = pd.DataFrame(Table)
 print(frame.to_markdown(index=False, tablefmt="grid", colalign=("center", "center", "center")))
 
 
-hist = pygal.Bar()
+hist = pygal.Bar(range = (0,1))
 hist.title = "Simualtion of 100 rolls a d20 and a d6. Save DC is " + str(target_roll)
 hist.xtitle = "Total roll"
 hist.ytitle = "Frequencies in probabilities"
