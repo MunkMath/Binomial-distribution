@@ -56,10 +56,9 @@ print(frame.to_markdown(index=False, tablefmt="grid", colalign=("center", "cente
 
 
 hist = pygal.Bar(range = (0,1))
-hist.title = "Simualtion of 100 rolls a d20 and a d6. Save DC is " + str(target_roll)
+hist.title = "Simulation of 100 rolls. Save DC is " + str(target_roll)
 hist.xtitle = "Total roll"
 hist.ytitle = "Frequencies in probabilities"
-hist.x_labels = list(range(2,25))
 
-hist.add("D20 and D4", probs)
+hist.add("D20 plus D4 probabilities", probs)
 hist.render_to_file("save_visual.svg")
